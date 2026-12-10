@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dublin Hotel | Home</title>
+
+    <!-- W3.CSS -->
+    <link rel="stylesheet"
+    href="https://www.w3schools.com/w3css/4/w3.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Roboto:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            color: #222;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Navigation */
+        .navbar {
+            max-width: 1200px;
+            margin: auto;
+            padding: 10px 20px;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .nav-links a {
+            font-size: 11px;
+            font-weight: 500;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+
+        .book-btn {
+            background-color: #168b5b;
+            color: white;
+            border: none;
+            padding: 10px 22px;
+            cursor: pointer;
+            font-size: 11px;
+        }
+
+        /* Hero section */
+        .hero {
+            max-width: 1200px;
+            margin: auto;
+            min-height: 440px;
+            position: relative;
+
+            background:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.15),
+                    rgba(0, 0, 0, 0.35)
+                ),
+                url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1800&q=85");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            line-height: 1.15;
+            margin-bottom: 120px;
+            font-weight: 700;
+        }
+
+        /* Booking form */
+        .booking-form {
+            position: absolute;
+            bottom: 42px;
+            display: flex;
+            flex-wrap: wrap;
+            background: white;
+            padding: 5px;
+            gap: 5px;
+            width: min(520px, 92%);
+            color: #333;
+        }
+
+        .booking-form input {
+            min-width: 0;
+            flex: 1;
+            padding: 12px 8px;
+            border: none;
+            font-size: 11px;
+        }
+
+        .booking-form button {
+            background: #168b5b;
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 10px;
+            cursor: pointer;
+        }
+
+        /* Welcome section */
+        .welcome {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+
+        .small-title {
+            color: #759d88;
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .welcome h2 {
+            font-size: 26px;
+            margin: 8px 0;
+        }
+
+        .welcome p {
+            color: #666;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .divider {
+            width: 35px;
+            height: 4px;
+            background: #b8cbbd;
+            margin: 30px auto;
+        }
+
+        /* Why book direct */
+        .benefits {
+            max-width: 950px;
+            margin: auto;
+            text-align: center;
+            padding: 0 20px 35px;
+        }
+
+        .benefits h2 {
+            font-size: 23px;
+            margin-bottom: 20px;
+        }
+
+        .benefit-item {
+            color: #777;
+            font-size: 12px;
+            padding: 10px;
+        }
+
+        .check {
+            color: #75a88d;
+            font-size: 19px;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        /* Cards section */
+        .cards-section {
+            background: #f7f7ef;
+            padding: 45px 20px;
+        }
+
+        .cards-container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .hotel-card {
+            background: white;
+            margin-bottom: 15px;
+            box-shadow: 0 1px 5px #ddd;
+        }
+
+        .hotel-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card-content h3 {
+            font-size: 17px;
+            margin-top: 0;
+        }
+
+        .card-content p {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.7;
+            min-height: 55px;
+        }
+
+        .read-btn {
+            color: #598c79;
+            background: white;
+            border: 1px solid #a8c4b7;
+            padding: 8px 18px;
+            font-size: 10px;
+            cursor: pointer;
+        }
+
+        /* Dublin history */
+        .history-section {
+            background: #b5cdb8;
+            padding: 45px 20px;
+        }
+
+        .history-container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .history-image {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .history-content {
+            background: white;
+            padding: 25px;
+            min-height: 240px;
+        }
+
+        .history-content h2 {
+            font-size: 21px;
+        }
+
+        .history-content p {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* Responsive design */
+        @media screen and (max-width: 600px) {
+            .navbar {
+                text-align: center;
+            }
+
+            .nav-links {
+                margin-top: 12px;
+            }
+
+            .nav-links a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero {
+                min-height: 380px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+                margin-bottom: 120px;
+            }
+
+            .booking-form {
+                bottom: 20px;
+            }
+
+            .booking-form input {
+                flex-basis: 40%;
+            }
+
+            .welcome h2 {
+                font-size: 23px;
+            }
+
+            .history-image {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="w3-white">
+        <div class="navbar w3-row">
+
+            <div class="w3-col s12 m3 l3">
+                <div class="logo">Dublin</div>
+            </div>
+
+            <div class="w3-col s12 m7 l7 nav-links w3-center">
+                <a href="#rooms">ROOMS</a>
+                <a href="#packages">SPECIAL OFFERS</a>
+                <a href="#gallery">GALLERY</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+
+            <div class="w3-col s12 m2 l2 w3-center">
+                <button class="book-btn"
+                onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
+                    BOOK NOW
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h1>
+            Relax and leave everyday<br>
+            worries behind
+        </h1>
+
+        <form class="booking-form" id="booking">
+
+            <input type="date" aria-label="Check-in date"
+            id="checkin" required>
+
+            <input type="date" aria-label="Check-out date"
+            id="checkout" required>
+
+            <button type="submit">CHECK AVAILABILITY</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome">
+
+        <div class="small-title">WELCOME TO DUBLIN - IRELAND</div>
+
+        <h2>A bustling city with a cosmopolitan vibe</h2>
+
+        <p>
+            The biggest draw to Dublin has to be its people.
+            They're the reason why the city is consistently
+            voted amongst the friendliest in Europe and in the world.
+            Explore the lively streets, discover historic landmarks,
+            and enjoy the city's many cultural attractions.
+        </p>
+
+        <div class="divider"></div>
+
+    </section>
+
+
+    <!-- WHY BOOK DIRECT -->
+    <section class="benefits" id="faq">
+
+        <h2>Why book direct</h2>
+
+        <div class="w3-row-padding">
+
+            <div class="w3-col s12 m4 l4 benefit-item">
+                <span class="check">✓</span>
+                Lowest rate guarantee
+            </div>
+
+            <div class="w3-col s12 m4 l4 benefit-item">
+                <span class="check">✓</span>
+                Free late check-out
+            </div>
+
+            <div class="w3-col s12 m4 l4 benefit-item">
+                <span class="check">✓</span>
+                Free welcome drink
+            </div>
+
+        </div>
+
+        <button class="book-btn w3-margin-top"
+        onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
+            BOOK NOW
+        </button>
+
+    </section>
+
+
+    <!-- HOTEL CARDS GRID -->
+    <section class="cards-section" id="rooms">
+
+        <div class="cards-container w3-row-padding">
+
+            <!-- CARD 1 -->
+            <div class="w3-col s12 m4 l4">
+
+                <div class="hotel-card">
+
+                    <img
+                    src="B3.jpg"auto=format&fit=crop&w=700&q=80"
+                    alt="Comfortable hotel bedroom">
+
+                    <div class="card-content">
+                        <h3>Our accommodations</h3>
+
+                        <p>
+                            Take a look at our breathtaking
+                            accommodations, designed with
+                            ultimate comfort in mind.
+                        </p>
+
+                        <button class="read-btn">READ MORE</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+            <div class="w3-col s12 m4 l4" id="packages">
+
+                <div class="hotel-card">
+
+                    <img
+                    src="P3.jpg"auto=format&fit=crop&w=700&q=80"
+                    alt="Restaurant dining experience">
+
+                    <div class="card-content">
+                        <h3>Our packages</h3>
+
+                        <p>
+                            Get something to celebrate or just
+                            want to make your stay extra special?
+                            Check out our packages!
+                        </p>
+
+                        <button class="read-btn">READ MORE</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+            <div class="w3-col s12 m4 l4" id="gallery">
+
+                <div class="hotel-card">
+
+                    <img
+                    src="H1.jpg"auto=format&fit=crop&w=700&q=80"
+                    alt="Luxury hotel facilities">
+
+                    <div class="card-content">
+                        <h3>Our amenities</h3>
+
+                        <p>
+                            Our hotel is well-equipped to leave
+                            nothing other than the best desired.
+                            We have a gym, sauna, pool and more.
+                        </p>
+
+                        <button class="read-btn">READ MORE</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DUBLIN HISTORY SECTION -->
+    <section class="history-section">
+
+        <div class="history-container w3-row-padding">
+
+            <div class="w3-col s12 m6 l6">
+
+                <img
+                class="history-image"
+                src="ShelbourneHotel.jpg"auto=format&fit=crop&w=1000&q=85"
+                alt="Historic European city beside a river">
+
+            </div>
+
+            <div class="w3-col s12 m6 l6">
+
+                <div class="history-content">
+
+                    <h2>Explore the rich history of Dublin</h2>
+
+                    <p>
+                        The city also has a spectacular history,
+                        featuring gorgeous architecture and
+                        internationally renowned museums.
+                        Walking around the city centre, you'll
+                        get to see picturesque streets, classical
+                        Georgian townhouses and Victorian parks.
+                    </p>
+
+                    <button class="read-btn">READ MORE</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="w3-center w3-padding-32" id="contact">
+        <h3>Dublin</h3>
+        <p>Discover Dublin. Enjoy your stay.</p>
+        <p>&copy; 2026 Dublin Hotel</p>
+    </footer>
+
+
+    <!-- Basic booking form validation -->
+    <script>
+        const bookingForm = document.getElementById("booking");
+        const checkin = document.getElementById("checkin");
+        const checkout = document.getElementById("checkout");
+
+        const today = new Date();
+        const todayString =
+            today.getFullYear() + "-" +
+            String(today.getMonth() + 1).padStart(2, "0") + "-" +
+            String(today.getDate()).padStart(2, "0");
+
+        checkin.min = todayString;
+        checkout.min = todayString;
+
+        checkin.addEventListener("change", function () {
+            checkout.min = checkin.value || todayString;
+
+            if (checkout.value && checkout.value <= checkin.value) {
+                checkout.value = "";
+            }
+        });
+
+        bookingForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            if (!checkin.value || !checkout.value ||
+                checkout.value <= checkin.value) {
+                alert("Please select a valid check-in and check-out date.");
+                return;
+            }
+
+            alert(
+                "Your selected dates are " +
+                checkin.value + " to " + checkout.value +
+                ". Connect a hotel booking service to check real availability."
+            );
+        });
+    </script>
+
+</body>
+</html>
